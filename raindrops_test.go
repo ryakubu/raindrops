@@ -1,7 +1,7 @@
 package main
 import "testing"
 
-func testRainDrops(t *testing.T){
+func TestRainDrops(t *testing.T){
 	test := []struct{
 		input int
 		expected string
